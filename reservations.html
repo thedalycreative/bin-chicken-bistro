@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservations — Bin Chicken Bistro</title>
+  <meta name="description" content="Reserve a sitting at Bin Chicken Bistro. By appointment only. The Head Critic does not suffer the punctually challenged." />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Italiana&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        Bin Chicken Bistro
+        <small>Établi MMXXIV · Perth</small>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">The Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="reservations.html">Reservations</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===================== PAGE HEADER ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center fade-in">
+          <p class="eyebrow">By Appointment Only</p>
+          <h1 class="display-3">Reservations</h1>
+          <div class="divider"><span class="divider-ornament">✣</span></div>
+          <p class="fs-5 mx-auto" style="max-width: 600px;">
+            Sittings are limited and the bins are particular. Please complete
+            the form below. The Bistro will respond within the hour
+            (weather, council schedules, and personal mood permitting).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESERVATION FORM ===================== -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+
+            <!-- Success message (hidden until form submitted) -->
+            <div id="formSuccess" class="alert d-none" style="background-color: var(--bcb-bone); border: 1px solid var(--bcb-oxblood); border-radius: 0; padding: 1.5rem; margin-bottom: 2rem;">
+              <p class="eyebrow mb-2">Thank You</p>
+              <h3 class="mb-2">Your Request Has Been Received</h3>
+              <p class="mb-0 fst-italic">
+                The Bistro will contact you presently to confirm your sitting.
+                Please do not approach any bin before this confirmation.
+              </p>
+            </div>
+
+            <!-- Bootstrap form with client-side validation -->
+            <form id="reservationForm" class="needs-validation" novalidate>
+
+              <div class="row g-4">
+
+                <!-- Name -->
+                <div class="col-md-6">
+                  <label for="ibisName" class="form-label">Diner's Name *</label>
+                  <input type="text" class="form-control" id="ibisName" required />
+                  <div class="invalid-feedback">A name, however ceremonial, is required.</div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-6">
+                  <label for="ibisEmail" class="form-label">Email *</label>
+                  <input type="email" class="form-control" id="ibisEmail" required />
+                  <div class="invalid-feedback">Please provide a valid email.</div>
+                </div>
+
+                <!-- Phone -->
+                <div class="col-md-6">
+                  <label for="ibisPhone" class="form-label">Telephone</label>
+                  <input type="tel" class="form-control" id="ibisPhone" />
+                </div>
+
+                <!-- Party Size -->
+                <div class="col-md-6">
+                  <label for="partySize" class="form-label">Party Size *</label>
+                  <select class="form-select" id="partySize" required>
+                    <option value="">— Select —</option>
+                    <option>One (solo diner)</option>
+                    <option>Two (a discreet pair)</option>
+                    <option>Three to five (a flock)</option>
+                    <option>Six to ten (an undertaking)</option>
+                    <option>Eleven or more (please call ahead)</option>
+                  </select>
+                  <div class="invalid-feedback">A party size is required.</div>
+                </div>
+
+                <!-- Date -->
+                <div class="col-md-6">
+                  <label for="resDate" class="form-label">Preferred Date *</label>
+                  <input type="date" class="form-control" id="resDate" required />
+                  <div class="invalid-feedback">Please select a date.</div>
+                </div>
+
+                <!-- Location -->
+                <div class="col-md-6">
+                  <label for="resLocation" class="form-label">Preferred Location *</label>
+                  <select class="form-select" id="resLocation" required>
+                    <option value="">— Select —</option>
+                    <option>Cottesloe Coastal Selection</option>
+                    <option>Northbridge Late Hour</option>
+                    <option>Kings Park Garden Atelier</option>
+                    <option>Hay Street Corporate</option>
+                    <option>Fremantle Cappuccino Strip</option>
+                    <option>Leederville Oxford Quarter</option>
+                    <option>No preference — surprise us</option>
+                  </select>
+                  <div class="invalid-feedback">A location is required.</div>
+                </div>
+
+                <!-- Sitting time (radio buttons) -->
+                <div class="col-12">
+                  <label class="form-label d-block mb-3">Preferred Sitting *</label>
+                  <div class="d-flex flex-wrap gap-4">
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="sitting" id="sittingDawn" value="dawn" required />
+                      <label class="form-check-label" for="sittingDawn">Dawn (the contemplative hour)</label>
+                    </div>
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="sitting" id="sittingLunch" value="lunch" />
+                      <label class="form-check-label" for="sittingLunch">Lunch (the corporate window)</label>
+                    </div>
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="sitting" id="sittingDusk" value="dusk" />
+                      <label class="form-check-label" for="sittingDusk">Dusk (the second flush)</label>
+                    </div>
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="sitting" id="sittingLate" value="late" />
+                      <label class="form-check-label" for="sittingLate">Late Hour (Northbridge only)</label>
+                    </div>
+
+                  </div>
+                  <div class="invalid-feedback d-block" id="sittingError" style="display: none !important;">Please select a sitting time.</div>
+                </div>
+
+                <!-- Dietary preference -->
+                <div class="col-12">
+                  <label class="form-label d-block mb-3">Dietary Preference</label>
+                  <div class="d-flex flex-wrap gap-4">
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="dietOmni" />
+                      <label class="form-check-label" for="dietOmni">Omnivorous</label>
+                    </div>
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="dietInsect" />
+                      <label class="form-check-label" for="dietInsect">Insectivorous</label>
+                    </div>
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="dietGF" />
+                      <label class="form-check-label" for="dietGF">Gluten-Curious</label>
+                    </div>
+
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="dietDairy" />
+                      <label class="form-check-label" for="dietDairy">No Dairy (post-Magnum incident)</label>
+                    </div>
+
+                  </div>
+                </div>
+
+                <!-- Notes -->
+                <div class="col-12">
+                  <label for="resNotes" class="form-label">Special Requests &amp; Provenance Notes</label>
+                  <textarea class="form-control" id="resNotes" rows="4" placeholder="Anniversaries, allergies, council ranger concerns, etc."></textarea>
+                </div>
+
+                <!-- Terms -->
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agreeTerms" required />
+                    <label class="form-check-label" for="agreeTerms">
+                      I acknowledge that the Bistro's bins are real, that the local council is occasionally a complication, and that I shall arrive on the wing rather than on foot. *
+                    </label>
+                    <div class="invalid-feedback">Acknowledgement is required.</div>
+                  </div>
+                </div>
+
+                <!-- Submit -->
+                <div class="col-12 text-center mt-4">
+                  <button type="submit" class="btn btn-bistro">Submit Reservation</button>
+                </div>
+
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOCATIONS ===================== -->
+    <section class="section" style="background-color: var(--bcb-cream);">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">Sittings Held At</p>
+          <h2>Our Featured Locations</h2>
+          <div class="divider"><span class="divider-ornament">✣</span></div>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="bistro-card h-100">
+              <span class="badge-bistro">West</span>
+              <h3 class="mt-3">Cottesloe Coast</h3>
+              <p class="tasting-notes">Marine Parade Public Bin #14, west of the surf club. Best at low tide.</p>
+              <p class="serif-rule">Open: 04:00–17:00</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="bistro-card h-100">
+              <span class="badge-bistro">Inner</span>
+              <h3 class="mt-3">Northbridge</h3>
+              <p class="tasting-notes">Beaufort &amp; Aberdeen loading dock. Late hour only. Discretion expected.</p>
+              <p class="serif-rule">Open: 02:30–05:00</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="bistro-card h-100">
+              <span class="badge-bistro">Central</span>
+              <h3 class="mt-3">Kings Park</h3>
+              <p class="tasting-notes">Synergy Parkland picnic cluster. Weekend afternoons preferred.</p>
+              <p class="serif-rule">Open: All Daylight</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="bistro-card h-100">
+              <span class="badge-bistro">CBD</span>
+              <h3 class="mt-3">Hay Street Mall</h3>
+              <p class="tasting-notes">Atrium bin. Tuesday lunch window only. Mind the cleaners.</p>
+              <p class="serif-rule">Open: 12:00–14:00</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="bistro-card h-100">
+              <span class="badge-bistro">South</span>
+              <h3 class="mt-3">Fremantle</h3>
+              <p class="tasting-notes">Cappuccino Strip, South Terrace. The sourdough is non-negotiable.</p>
+              <p class="serif-rule">Open: 09:00–16:00</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="bistro-card h-100">
+              <span class="badge-bistro">North</span>
+              <h3 class="mt-3">Leederville</h3>
+              <p class="tasting-notes">Oxford Street. The oat-milk crowd is generous, if loud.</p>
+              <p class="serif-rule">Open: 07:00–15:00</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <p class="eyebrow mb-2">Should You Wish To Reach Us</p>
+            <h2 class="mb-4">Contact</h2>
+            <div class="row g-4 justify-content-center">
+              <div class="col-md-4">
+                <p class="serif-rule mb-2">Telephone</p>
+                <p class="fs-5">(08) 8888 IBIS</p>
+              </div>
+              <div class="col-md-4">
+                <p class="serif-rule mb-2">Correspondence</p>
+                <p class="fs-5">reserve@binchicken.bistro</p>
+              </div>
+              <div class="col-md-4">
+                <p class="serif-rule mb-2">In Person</p>
+                <p class="fs-5">Approach any bin.<br/>One of us is always there.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bistro-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h4>The Bistro</h4>
+          <p>A house dedicated to the considered foraging of Perth's finest refuse vessels, in service of the discerning ibis.</p>
+        </div>
+        <div class="col-md-4">
+          <h4>Visit</h4>
+          <ul>
+            <li>Various Bins Citywide</li>
+            <li>Perth, Western Australia</li>
+            <li>Open: All Daylight Hours</li>
+            <li>Tel. (08) 8888 IBIS</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="menu.html">The Menu</a></li>
+            <li><a href="reviews.html">Bin Reviews</a></li>
+            <li><a href="about.html">About The House</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="copyright">© MMXXVI Bin Chicken Bistro · All Refuse Reserved</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Form validation script (Bootstrap-standard pattern) -->
+  <script>
+    (function () {
+      'use strict';
+      var form = document.getElementById('reservationForm');
+      var successAlert = document.getElementById('formSuccess');
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+
+        if (form.checkValidity()) {
+          // Show success message, reset form, scroll to success
+          successAlert.classList.remove('d-none');
+          form.classList.remove('was-validated');
+          form.reset();
+          successAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          form.classList.add('was-validated');
+        }
+      }, false);
+    })();
+  </script>
+</body>
+</html>

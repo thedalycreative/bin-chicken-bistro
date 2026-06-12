@@ -1,0 +1,691 @@
+/* ==========================================================================
+   Bin Chicken Bistro — custom styling
+   Refined editorial aesthetic, overrides Bootstrap defaults.
+   ========================================================================== */
+
+:root {
+  --bcb-bone: #f4efe6;
+  --bcb-cream: #ebe3d3;
+  --bcb-ink: #1a1814;
+  --bcb-ink-soft: #3d3934;
+  --bcb-oxblood: #6b2418;
+  --bcb-oxblood-deep: #4a1810;
+  --bcb-gold: #a8895a;
+  --bcb-rule: #c4b89e;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--bcb-ink);
+  background-color: var(--bcb-bone);
+  letter-spacing: 0.01em;
+}
+
+/* Subtle paper texture using SVG noise */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.35;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+main, header, footer, nav {
+  position: relative;
+  z-index: 2;
+}
+
+/* --- Typography --------------------------------------------------------- */
+
+h1, h2, h3, h4, h5, h6,
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: 'Italiana', 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--bcb-ink);
+}
+
+h1, .h1 { font-size: clamp(2.5rem, 5vw, 4.25rem); line-height: 1.1; }
+h2, .h2 { font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.15; }
+h3, .h3 { font-size: clamp(1.5rem, 2.5vw, 1.875rem); line-height: 1.2; }
+
+.eyebrow {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--bcb-oxblood);
+}
+
+.serif-rule {
+  font-family: 'Italiana', serif;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--bcb-ink-soft);
+}
+
+.drop-cap::first-letter {
+  font-family: 'Italiana', serif;
+  font-size: 4.5rem;
+  float: left;
+  line-height: 0.85;
+  margin: 0.1rem 0.5rem 0 0;
+  color: var(--bcb-oxblood);
+}
+
+/* Decorative divider */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--bcb-rule);
+  margin: 2rem 0;
+}
+.divider::before, .divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--bcb-rule);
+  max-width: 120px;
+}
+.divider-ornament {
+  font-size: 0.9rem;
+  color: var(--bcb-gold);
+}
+
+/* --- Navbar ------------------------------------------------------------- */
+
+.navbar {
+  background-color: var(--bcb-bone);
+  border-bottom: 1px solid var(--bcb-rule);
+  padding: 1.25rem 0;
+}
+
+.navbar-brand {
+  font-family: 'Italiana', serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bcb-ink) !important;
+}
+
+.navbar-brand small {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  color: var(--bcb-oxblood);
+  margin-top: 0.15rem;
+}
+
+.navbar-nav .nav-link {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--bcb-ink) !important;
+  padding: 0.5rem 1.1rem !important;
+  position: relative;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 1.1rem;
+  right: 1.1rem;
+  bottom: 0.25rem;
+  height: 1px;
+  background: var(--bcb-oxblood);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.navbar-toggler {
+  border: 1px solid var(--bcb-ink);
+  border-radius: 0;
+  padding: 0.4rem 0.6rem;
+}
+
+.navbar-toggler:focus { box-shadow: none; }
+
+/* --- Hero --------------------------------------------------------------- */
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6rem 1rem;
+  position: relative;
+  border-bottom: 1px solid var(--bcb-rule);
+}
+
+.hero-frame {
+  border: 1px solid var(--bcb-rule);
+  padding: 4rem 3rem;
+  max-width: 720px;
+  margin: 0 auto;
+  background: rgba(244, 239, 230, 0.6);
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: 0.95;
+  margin-bottom: 1.5rem;
+}
+
+.hero-est {
+  font-style: italic;
+  letter-spacing: 0.1em;
+  color: var(--bcb-ink-soft);
+  margin-bottom: 2rem;
+}
+
+/* --- Sections ----------------------------------------------------------- */
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-tight {
+  padding: 3rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* --- Cards (menu items, reviews) --------------------------------------- */
+
+.card {
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+.bistro-card {
+  background-color: rgba(244, 239, 230, 0.4);
+  border: 1px solid var(--bcb-rule);
+  padding: 2rem 1.75rem;
+  height: 100%;
+  transition: border-color 0.4s ease, background-color 0.4s ease;
+  position: relative;
+}
+
+.bistro-card:hover {
+  border-color: var(--bcb-oxblood);
+  background-color: rgba(244, 239, 230, 0.8);
+}
+
+.bistro-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.bistro-card .tasting-notes {
+  font-style: italic;
+  color: var(--bcb-ink-soft);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.bistro-card .price {
+  font-family: 'Italiana', serif;
+  letter-spacing: 0.2em;
+  font-size: 0.9rem;
+  color: var(--bcb-oxblood);
+  border-top: 1px solid var(--bcb-rule);
+  padding-top: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* --- Star rating -------------------------------------------------------- */
+
+.stars {
+  color: var(--bcb-oxblood);
+  letter-spacing: 0.2em;
+  font-size: 1.1rem;
+}
+
+.stars .star-empty {
+  color: var(--bcb-rule);
+}
+
+/* --- Menu page specifics ----------------------------------------------- */
+
+.course-header {
+  text-align: center;
+  margin: 4rem 0 2rem;
+}
+
+.course-header .course-roman {
+  font-family: 'Italiana', serif;
+  font-size: 1rem;
+  letter-spacing: 0.35em;
+  color: var(--bcb-gold);
+  margin-bottom: 0.5rem;
+}
+
+.course-header h2 {
+  margin: 0;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 1.75rem 0;
+  border-bottom: 1px dotted var(--bcb-rule);
+}
+
+.menu-item:last-child { border-bottom: none; }
+
+.menu-item-name {
+  font-family: 'Italiana', serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.4rem;
+}
+
+.menu-item-provenance {
+  font-style: italic;
+  color: var(--bcb-ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.menu-item-price {
+  font-family: 'Italiana', serif;
+  letter-spacing: 0.15em;
+  font-size: 1rem;
+  color: var(--bcb-oxblood);
+  white-space: nowrap;
+  padding-top: 0.25rem;
+}
+
+/* --- Buttons ------------------------------------------------------------ */
+
+.btn {
+  border-radius: 0;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  padding: 0.85rem 2rem;
+  transition: all 0.3s ease;
+}
+
+.btn-bistro {
+  background-color: var(--bcb-ink);
+  color: var(--bcb-bone);
+  border: 1px solid var(--bcb-ink);
+}
+
+.btn-bistro:hover {
+  background-color: var(--bcb-oxblood);
+  border-color: var(--bcb-oxblood);
+  color: var(--bcb-bone);
+}
+
+.btn-outline-bistro {
+  background-color: transparent;
+  color: var(--bcb-ink);
+  border: 1px solid var(--bcb-ink);
+}
+
+.btn-outline-bistro:hover {
+  background-color: var(--bcb-ink);
+  color: var(--bcb-bone);
+}
+
+/* --- Forms -------------------------------------------------------------- */
+
+.form-label {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--bcb-ink-soft);
+  margin-bottom: 0.5rem;
+}
+
+.form-control,
+.form-select {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--bcb-rule);
+  border-radius: 0;
+  padding: 0.6rem 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+  color: var(--bcb-ink);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: transparent;
+  border-color: var(--bcb-oxblood);
+  box-shadow: none;
+  outline: none;
+}
+
+.form-check-input {
+  border-radius: 0;
+  border-color: var(--bcb-rule);
+}
+
+.form-check-input:checked {
+  background-color: var(--bcb-oxblood);
+  border-color: var(--bcb-oxblood);
+}
+
+.form-check-label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: var(--bcb-ink);
+}
+
+/* --- Accordion ---------------------------------------------------------- */
+
+.accordion-item {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--bcb-rule);
+}
+
+.accordion-button {
+  background-color: transparent;
+  font-family: 'Italiana', serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.08em;
+  color: var(--bcb-ink);
+  padding: 1.25rem 0;
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: transparent;
+  color: var(--bcb-oxblood);
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: transparent;
+}
+
+.accordion-body {
+  padding: 0 0 1.5rem 0;
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--bcb-ink-soft);
+}
+
+/* --- Modals ------------------------------------------------------------- */
+
+.modal-content {
+  background-color: var(--bcb-bone);
+  border: 1px solid var(--bcb-rule);
+  border-radius: 0;
+  color: var(--bcb-ink);
+}
+
+.modal-header {
+  border-bottom: 1px solid var(--bcb-rule);
+  padding: 1.5rem 2rem;
+}
+
+.modal-title {
+  font-family: 'Italiana', serif;
+  letter-spacing: 0.05em;
+}
+
+.modal-body {
+  padding: 2rem;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* --- Carousel ----------------------------------------------------------- */
+
+.bistro-carousel {
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 1rem 4rem;
+}
+
+.bistro-carousel .carousel-item {
+  padding: 2rem 1rem;
+}
+
+.bistro-carousel blockquote {
+  font-family: 'Italiana', serif;
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  line-height: 1.4;
+  color: var(--bcb-ink);
+  margin-bottom: 1.5rem;
+}
+
+.bistro-carousel .citation {
+  font-style: italic;
+  color: var(--bcb-oxblood);
+  letter-spacing: 0.1em;
+  font-size: 0.95rem;
+}
+
+.bistro-carousel .carousel-control-prev,
+.bistro-carousel .carousel-control-next {
+  width: 3rem;
+  opacity: 0.6;
+}
+
+.bistro-carousel .carousel-control-prev-icon,
+.bistro-carousel .carousel-control-next-icon {
+  filter: invert(1) grayscale(1);
+  width: 1.5rem;
+}
+
+.carousel-indicators {
+  bottom: -2.5rem;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: var(--bcb-rule);
+  border: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin: 0 5px;
+  opacity: 1;
+}
+
+.carousel-indicators .active {
+  background-color: var(--bcb-oxblood);
+}
+
+/* --- Footer ------------------------------------------------------------- */
+
+.bistro-footer {
+  background-color: var(--bcb-ink);
+  color: var(--bcb-cream);
+  padding: 4rem 0 2rem;
+  margin-top: 6rem;
+}
+
+.bistro-footer h4 {
+  color: var(--bcb-bone);
+  font-size: 1rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.bistro-footer p, .bistro-footer a, .bistro-footer li {
+  color: rgba(244, 239, 230, 0.7);
+  text-decoration: none;
+  font-size: 1rem;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.bistro-footer a:hover {
+  color: var(--bcb-bone);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bistro-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bistro-footer ul li {
+  margin-bottom: 0.4rem;
+}
+
+.bistro-footer .footer-divider {
+  border-top: 1px solid rgba(244, 239, 230, 0.15);
+  margin: 3rem 0 1.5rem;
+}
+
+.bistro-footer .copyright {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(244, 239, 230, 0.4);
+  text-align: center;
+}
+
+/* --- Badges ------------------------------------------------------------- */
+
+.badge-bistro {
+  background-color: transparent;
+  border: 1px solid var(--bcb-oxblood);
+  color: var(--bcb-oxblood);
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0;
+}
+
+/* --- Press quotes ------------------------------------------------------- */
+
+.press-quote {
+  text-align: center;
+  padding: 2rem 1rem;
+  border-left: 1px solid var(--bcb-rule);
+  border-right: 1px solid var(--bcb-rule);
+}
+
+.press-quote blockquote {
+  font-family: 'Italiana', serif;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+
+.press-quote .citation {
+  font-style: italic;
+  color: var(--bcb-oxblood);
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+/* --- Page reveal animation --------------------------------------------- */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeUp 0.9s ease both;
+}
+.fade-in-delay-1 { animation: fadeUp 0.9s ease 0.15s both; }
+.fade-in-delay-2 { animation: fadeUp 0.9s ease 0.3s both; }
+.fade-in-delay-3 { animation: fadeUp 0.9s ease 0.45s both; }
+
+/* --- Image Integrations ------------------------------------------------ */
+
+.hero-illustration {
+  border: 1px solid var(--bcb-rule);
+  padding: 0.75rem;
+  background-color: var(--bcb-cream);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  border-radius: 0;
+  max-height: 500px;
+  object-fit: contain;
+}
+
+.card-img-wrapper {
+  overflow: hidden;
+  border: 1px solid var(--bcb-rule);
+  padding: 0.5rem;
+  background-color: var(--bcb-cream);
+  transition: border-color 0.4s ease;
+}
+
+.card-sketch {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.bistro-card:hover .card-img-wrapper {
+  border-color: var(--bcb-oxblood);
+}
+
+.bistro-card:hover .card-sketch {
+  transform: scale(1.05);
+}
+
+.critic-portrait-img {
+  border: 1px solid var(--bcb-rule);
+  padding: 0.75rem;
+  background-color: var(--bcb-cream);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-radius: 0;
+  max-width: 100%;
+  height: auto;
+}
+
+/* --- Responsive tweaks ------------------------------------------------- */
+
+@media (max-width: 768px) {
+  .hero-frame { padding: 2.5rem 1.5rem; }
+  .menu-item { flex-direction: column; gap: 0.5rem; }
+  .menu-item-price { padding-top: 0; }
+  .bistro-carousel { padding: 1rem 1.5rem; }
+  .section { padding: 3.5rem 0; }
+  .hero { text-align: center; }
+  .hero-illustration { margin-top: 2rem; }
+}

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bin Reviews — Bin Chicken Bistro</title>
+  <meta name="description" content="The Head Critic's considered reviews of Perth's foremost refuse vessels. Updated weekly." />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Italiana&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        Bin Chicken Bistro
+        <small>Établi MMXXIV · Perth</small>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">The Menu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="reviews.html">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservations.html">Reservations</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===================== PAGE HEADER ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center fade-in">
+          <p class="eyebrow">From The Critic's Notebook</p>
+          <h1 class="display-3">Bin Reviews</h1>
+          <div class="divider"><span class="divider-ornament">✣</span></div>
+          <p class="fs-5 mx-auto" style="max-width: 640px;">
+            The Head Critic, Maître Threskiornis Molucca, visits each establishment
+            unannounced and rates it on provenance, freshness, ambient atmosphere,
+            and the difficulty of the lid.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEW CARDS ===================== -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="row g-4">
+
+          <!-- ===== Review 1 ===== -->
+          <div class="col-md-6 col-lg-4">
+            <article class="bistro-card d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-bistro">Cottesloe</span>
+                <span class="stars" aria-label="4 of 5 stars">✦ ✦ ✦ ✦ <span class="star-empty">✦</span></span>
+              </div>
+              <h3 class="mt-2">Marine Parade<br/>Public Bin #14</h3>
+              <p class="tasting-notes mt-2 mb-3 flex-grow-1">
+                "A bin of profound coastal honesty. The fish-and-chip notes
+                are forward but never strident. One leaves with sand in the crop
+                and gratitude in the heart."
+              </p>
+              <p class="serif-rule mb-3">Visited 14 May 2026</p>
+              <button type="button" class="btn btn-outline-bistro mt-auto" data-bs-toggle="modal" data-bs-target="#review1">
+                Read In Full
+              </button>
+            </article>
+          </div>
+
+          <!-- ===== Review 2 ===== -->
+          <div class="col-md-6 col-lg-4">
+            <article class="bistro-card d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-bistro">Northbridge</span>
+                <span class="stars" aria-label="5 of 5 stars">✦ ✦ ✦ ✦ ✦</span>
+              </div>
+              <h3 class="mt-2">Beaufort &amp; Aberdeen<br/>Loading Dock</h3>
+              <p class="tasting-notes mt-2 mb-3 flex-grow-1">
+                "The finest dining vessel in the Perth metropolitan area. The
+                Critic finds himself returning weekly, weeping softly into the
+                chiko-roll wrappers, unable to articulate why."
+              </p>
+              <p class="serif-rule mb-3">Visited 02 May 2026</p>
+              <button type="button" class="btn btn-outline-bistro mt-auto" data-bs-toggle="modal" data-bs-target="#review2">
+                Read In Full
+              </button>
+            </article>
+          </div>
+
+          <!-- ===== Review 3 ===== -->
+          <div class="col-md-6 col-lg-4">
+            <article class="bistro-card d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-bistro">Kings Park</span>
+                <span class="stars" aria-label="4 of 5 stars">✦ ✦ ✦ ✦ <span class="star-empty">✦</span></span>
+              </div>
+              <h3 class="mt-2">Synergy Parkland<br/>Picnic Bin Cluster</h3>
+              <p class="tasting-notes mt-2 mb-3 flex-grow-1">
+                "Weekend offerings are unmatched in their refinement. Birthday
+                cake corners. Cheese platter scraps. The occasional unfinished
+                bottle of Asahi. A picnic of picnics."
+              </p>
+              <p class="serif-rule mb-3">Visited 28 April 2026</p>
+              <button type="button" class="btn btn-outline-bistro mt-auto" data-bs-toggle="modal" data-bs-target="#review3">
+                Read In Full
+              </button>
+            </article>
+          </div>
+
+          <!-- ===== Review 4 ===== -->
+          <div class="col-md-6 col-lg-4">
+            <article class="bistro-card d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-bistro">Hay Street</span>
+                <span class="stars" aria-label="3 of 5 stars">✦ ✦ ✦ <span class="star-empty">✦</span> <span class="star-empty">✦</span></span>
+              </div>
+              <h3 class="mt-2">Hay Street Mall<br/>Atrium Bin</h3>
+              <p class="tasting-notes mt-2 mb-3 flex-grow-1">
+                "Corporate. Hurried. Yet there are moments — a half-Boost juice,
+                a forgotten sushi roll — that suggest the establishment has not
+                entirely given up on itself."
+              </p>
+              <p class="serif-rule mb-3">Visited 21 April 2026</p>
+              <button type="button" class="btn btn-outline-bistro mt-auto" data-bs-toggle="modal" data-bs-target="#review4">
+                Read In Full
+              </button>
+            </article>
+          </div>
+
+          <!-- ===== Review 5 ===== -->
+          <div class="col-md-6 col-lg-4">
+            <article class="bistro-card d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-bistro">Subiaco</span>
+                <span class="stars" aria-label="2 of 5 stars">✦ ✦ <span class="star-empty">✦</span> <span class="star-empty">✦</span> <span class="star-empty">✦</span></span>
+              </div>
+              <h3 class="mt-2">Optus Stadium<br/>Western Forecourt</h3>
+              <p class="tasting-notes mt-2 mb-3 flex-grow-1">
+                "A disappointment of stadium dimensions. Spilt beer, trampled
+                hot dogs, and not a single piece of finger food worth the
+                approach. The Critic was, frankly, distressed."
+              </p>
+              <p class="serif-rule mb-3">Visited 15 April 2026</p>
+              <button type="button" class="btn btn-outline-bistro mt-auto" data-bs-toggle="modal" data-bs-target="#review5">
+                Read In Full
+              </button>
+            </article>
+          </div>
+
+          <!-- ===== Review 6 ===== -->
+          <div class="col-md-6 col-lg-4">
+            <article class="bistro-card d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-bistro">Fremantle</span>
+                <span class="stars" aria-label="5 of 5 stars">✦ ✦ ✦ ✦ ✦</span>
+              </div>
+              <h3 class="mt-2">Cappuccino Strip<br/>South Terrace</h3>
+              <p class="tasting-notes mt-2 mb-3 flex-grow-1">
+                "A masterwork. Sourdough crusts of architectural integrity.
+                Half-eaten arancini. The lingering froth of an oat-milk flat
+                white. One forgets, briefly, what one is."
+              </p>
+              <p class="serif-rule mb-3">Visited 07 April 2026</p>
+              <button type="button" class="btn btn-outline-bistro mt-auto" data-bs-toggle="modal" data-bs-target="#review6">
+                Read In Full
+              </button>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RATING KEY ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-4">
+          <p class="eyebrow">The Star Rating System</p>
+          <h2>A Note On Our Ratings</h2>
+          <div class="divider"><span class="divider-ornament">✣</span></div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <ul class="list-unstyled fs-5">
+              <li class="d-flex gap-3 py-2 border-bottom" style="border-color: var(--bcb-rule) !important;">
+                <span class="stars" style="min-width: 110px;">✦ <span class="star-empty">✦ ✦ ✦ ✦</span></span>
+                <span><em>Not Recommended.</em> The Critic suggests another suburb entirely.</span>
+              </li>
+              <li class="d-flex gap-3 py-2 border-bottom" style="border-color: var(--bcb-rule) !important;">
+                <span class="stars" style="min-width: 110px;">✦ ✦ <span class="star-empty">✦ ✦ ✦</span></span>
+                <span><em>Acceptable.</em> Will not nourish, but will not offend.</span>
+              </li>
+              <li class="d-flex gap-3 py-2 border-bottom" style="border-color: var(--bcb-rule) !important;">
+                <span class="stars" style="min-width: 110px;">✦ ✦ ✦ <span class="star-empty">✦ ✦</span></span>
+                <span><em>Commendable.</em> A worthy stop, if passing through.</span>
+              </li>
+              <li class="d-flex gap-3 py-2 border-bottom" style="border-color: var(--bcb-rule) !important;">
+                <span class="stars" style="min-width: 110px;">✦ ✦ ✦ ✦ <span class="star-empty">✦</span></span>
+                <span><em>Excellent.</em> Worth a deliberate flight.</span>
+              </li>
+              <li class="d-flex gap-3 py-2">
+                <span class="stars" style="min-width: 110px;">✦ ✦ ✦ ✦ ✦</span>
+                <span><em>Exceptional.</em> The Critic has wept here, on more than one occasion.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== MODALS ===================== -->
+
+  <!-- Modal 1 -->
+  <div class="modal fade" id="review1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Marine Parade Public Bin #14</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="serif-rule mb-3">Cottesloe · Visited 14 May 2026 · ✦ ✦ ✦ ✦ ✦</p>
+          <p class="drop-cap">
+            It was the gulls that first told me. They lined the railing in twos and threes,
+            silent, attentive, as if waiting for the curtain. I knew, then, that I had arrived
+            at something significant.
+          </p>
+          <p>
+            Bin #14 — the green one, slightly western of the surf club — is not a bin you
+            stumble upon. It is a bin you are <em>led to</em>. The hot chips, sun-aged in
+            their paper, had achieved that particular texture only the Cottesloe afternoon can
+            produce. The malt vinegar had not so much evaporated as <em>matured</em>.
+          </p>
+          <p>
+            I docked one star, reluctantly, for the difficulty of the lid. But the offering
+            within is unimpeachable. Recommended without reservation, for those willing to
+            arrive between four and six on a windless day.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="review2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Beaufort &amp; Aberdeen Loading Dock</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="serif-rule mb-3">Northbridge · Visited 02 May 2026 · ✦ ✦ ✦ ✦ ✦</p>
+          <p class="drop-cap">
+            I have approached this review for several weeks now, and only this morning
+            did I find the language for it. The Beaufort &amp; Aberdeen loading dock is,
+            simply, the finest dining vessel currently operating in the Perth metropolitan area.
+          </p>
+          <p>
+            Arrive between 2:30 and 4:00am. The kebab houses have done their work. The dance
+            floors have emptied. What remains in the dock is not refuse but <em>residue</em> —
+            the soft sediment of an evening that perhaps went on too long, but always, always
+            went on with intent.
+          </p>
+          <p>
+            I will not list what is here. I cannot. To list is to diminish. The Critic returns
+            weekly, weeping softly into the chiko-roll wrappers, unable to articulate why.
+            <em>Vale.</em>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="review3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Synergy Parkland Picnic Bin Cluster</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="serif-rule mb-3">Kings Park · Visited 28 April 2026 · ✦ ✦ ✦ ✦</p>
+          <p class="drop-cap">
+            Kings Park is a paradox. The view is unimpeachable. The picnickers are generous.
+            The bins, however, are emptied with a regularity that borders on aggression. The
+            Critic must time his approach.
+          </p>
+          <p>
+            Sunday between two and four is the window. The birthday parties have wound down.
+            The grazing platters have done their grazing. There is, in particular, a small
+            black bin near the western pines where the cake corners gather. I will say
+            nothing more about its precise location.
+          </p>
+          <p>
+            One star withheld for the joggers, who are loud and unconsidered, and who
+            occasionally make eye contact.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4 -->
+  <div class="modal fade" id="review4" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Hay Street Mall Atrium Bin</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="serif-rule mb-3">Perth CBD · Visited 21 April 2026 · ✦ ✦ ✦</p>
+          <p class="drop-cap">
+            Hay Street wants to be loved. One can tell. The atrium bin — wide-mouthed, brass-rimmed,
+            generously positioned — has all the architectural ambition of a finer establishment,
+            and almost none of the substance.
+          </p>
+          <p>
+            Tuesday lunch is the moment. The corporate workers descend, eat too quickly, and
+            discard with the haste of the unfulfilled. There is dignity here, briefly. A
+            half-Boost juice. A poke bowl with the avocado intact. A sushi roll abandoned
+            mid-decision.
+          </p>
+          <p>
+            Two stars withheld for the cleaning roster, which is punishing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5 -->
+  <div class="modal fade" id="review5" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Optus Stadium, Western Forecourt</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="serif-rule mb-3">Burswood · Visited 15 April 2026 · ✦ ✦</p>
+          <p class="drop-cap">
+            I had hoped for more. I had been told to hope for more. The forecourt bins, after
+            a Saturday Eagles fixture, were spoken of in certain circles as a revelation. They
+            are not.
+          </p>
+          <p>
+            What I found was carnage. Spilt mid-strength. Trampled hot dogs. A child's churro,
+            half-buried in mustard, weeping. Not a single piece of finger food worth the
+            approach. The Critic departed, in spirit, before he departed in body.
+          </p>
+          <p>
+            Two stars only, and those grudgingly, for the persistence of the smell of
+            cinnamon doughnuts. A lone civility in an evening of disorder.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6 -->
+  <div class="modal fade" id="review6" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Cappuccino Strip, South Terrace</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="serif-rule mb-3">Fremantle · Visited 07 April 2026 · ✦ ✦ ✦ ✦ ✦</p>
+          <p class="drop-cap">
+            The Cappuccino Strip does not require an introduction. The Critic will not provide one.
+            One simply must know.
+          </p>
+          <p>
+            The sourdough crusts arrive at the bin with architectural integrity already
+            established. The arancini are halved by the diners, never abandoned. The oat-milk
+            flat whites linger at the rim of their disposable cups, a froth that has, by
+            mid-afternoon, become more idea than substance.
+          </p>
+          <p>
+            I sat upon the railing for some time, watching the fishing boats. The wind shifted.
+            I am not a sentimental ibis, but I will not pretend. One forgets, briefly, what one is.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bistro-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h4>The Bistro</h4>
+          <p>A house dedicated to the considered foraging of Perth's finest refuse vessels, in service of the discerning ibis.</p>
+        </div>
+        <div class="col-md-4">
+          <h4>Visit</h4>
+          <ul>
+            <li>Various Bins Citywide</li>
+            <li>Perth, Western Australia</li>
+            <li>Open: All Daylight Hours</li>
+            <li>Tel. (08) 8888 IBIS</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="menu.html">The Menu</a></li>
+            <li><a href="reviews.html">Bin Reviews</a></li>
+            <li><a href="about.html">About The House</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="copyright">© MMXXVI Bin Chicken Bistro · All Refuse Reserved</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
