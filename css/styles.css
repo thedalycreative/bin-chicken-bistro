@@ -4,8 +4,8 @@
    ========================================================================== */
 
 :root {
-  --bcb-bone: #f4efe6;
-  --bcb-cream: #ebe3d3;
+  --bcb-bone: #f8f6f0;
+  --bcb-cream: #f4ebd7;
   --bcb-ink: #1a1814;
   --bcb-ink-soft: #3d3934;
   --bcb-oxblood: #6b2418;
@@ -297,7 +297,7 @@ h3, .h3 { font-size: clamp(1.5rem, 2.5vw, 1.875rem); line-height: 1.2; }
 .menu-item {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   gap: 2rem;
   padding: 1.75rem 0;
   border-bottom: 1px dotted var(--bcb-rule);
@@ -325,7 +325,29 @@ h3, .h3 { font-size: clamp(1.5rem, 2.5vw, 1.875rem); line-height: 1.2; }
   font-size: 1rem;
   color: var(--bcb-oxblood);
   white-space: nowrap;
-  padding-top: 0.25rem;
+}
+
+.menu-item-img-wrapper {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: none;
+}
+
+.menu-item-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.4s ease;
+}
+
+.menu-item:hover .menu-item-img {
+  transform: scale(1.08);
 }
 
 /* --- Buttons ------------------------------------------------------------ */

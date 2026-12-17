@@ -18,11 +18,11 @@ This is a fun, lighthearted multi-page parody website built for the most discern
 
 Here is a quick tour of the files in this project:
 
-- 🏠 **[index.html](file:///Users/thetimdaly/Desktop/VS%20Code/bin-chicken-bistro/index.html)** — The homepage, featuring our hero illustration, philosophy, signature menu preview cards, and reviews carousel.
-- 🍽️ **[menu.html](file:///Users/thetimdaly/Desktop/VS%20Code/bin-chicken-bistro/menu.html)** — The five-course tasting menu, organized inside a clean Bootstrap accordion.
-- 📝 **[reviews.html](file:///Users/thetimdaly/Desktop/VS%20Code/bin-chicken-bistro/reviews.html)** — Head Critic Maître Molucca’s reviews of local bins. Click a bin to read the full review inside a pop-up modal!
-- 🕵️‍♂️ **[about.html](file:///Users/thetimdaly/Desktop/VS%20Code/bin-chicken-bistro/about.html)** — The history of the Bistro, the Head Critic’s distinguished profile, and his list of honors.
-- 📅 **[reservations.html](file:///Users/thetimdaly/Desktop/VS%20Code/bin-chicken-bistro/reservations.html)** — A booking form with responsive inputs and real-time form validation.
+- 🏠 **[index.html](index.html)** — The homepage, featuring our hero illustration, philosophy, signature menu preview cards, and reviews carousel.
+- 🍽️ **[menu.html](menu.html)** — The five-course tasting menu, organized inside a clean Bootstrap accordion.
+- 📝 **[reviews.html](reviews.html)** — Head Critic Maître Molucca’s reviews of local bins. Click a bin to read the full review inside a pop-up modal!
+- 🕵️‍♂️ **[about.html](about.html)** — The history of the Bistro, the Head Critic’s distinguished profile, and his list of honors.
+- 📅 **[reservations.html](reservations.html)** — A booking form with responsive inputs and real-time form validation.
 
 ---
 
