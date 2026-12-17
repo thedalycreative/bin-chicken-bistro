@@ -101,7 +101,7 @@ Every bin gets a score, a summary and a longer review for those with the stomach
 | ⭐⭐⭐⭐ | Excellent. Worth a deliberate flight. |
 | ⭐⭐⭐⭐⭐ | Exceptional. The Critic has wept here. |
 
-## 🧑‍🍳 Recipe (tech stack)
+## 🍳 Recipe (tech stack)
 
 | Ingredient | What it does |
 |---|---|
